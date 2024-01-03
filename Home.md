@@ -1,4 +1,7 @@
 # Welcome to the Distributed Compute Coin wiki!
+
+## **_This wiki is currently out of date for the C++ implementation._**
+
 Distributed Compute Coin or DCC is based on sharing mining hardware with developers in order to run their programs better and compute a lot of data quickly. Anybody can submit code to be run across the peer-to-peer network, and will pay for that using this crypto. Learn how the entire system works, and how to create your own programs below.
 
 ***
